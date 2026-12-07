@@ -1,0 +1,19 @@
+# local settings and secrets
+.env
+.env.*
+!.env.example
+
+# generated
+evals/out/
+.cache/
+*.db
+*.sqlite
+
+# python / node / os
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+node_modules/
+.DS_Store
+.deepeval/

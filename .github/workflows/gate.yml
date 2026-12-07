@@ -1,0 +1,34 @@
+name: quality gate
+
+# T10: runs the golden set 3 times and applies evals/gate/quality_gates.json. A failing gate blocks the PR once you
+# make "quality gate" a required check (docs/CI-GITHUB.md). All the logic is in evals/gate/run_gate.sh.
+on:
+  pull_request:
+    paths-ignore: ["**.md", "docs/**"]
+  workflow_dispatch:
+
+concurrency:
+  group: gate-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    name: quality gate (mock model, no key)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run the gate
+        run: sh evals/gate/run_gate.sh
+      - name: Upload results
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: gate
+          path: |
+            evals/out/candidate.json
+            evals/out/gate.json
+          if-no-files-found: warn

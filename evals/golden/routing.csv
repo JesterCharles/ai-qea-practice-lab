@@ -1,0 +1,31 @@
+utterance,expected_route
+How many days do I have to return a tent?,kb
+Is shipping free on a $90 order?,kb
+Do you deliver express to a PO box?,kb
+What's the temperature rating of the Summit 20?,kb
+How do I turn on two-step verification?,kb
+Do gift cards expire?,kb
+Can I stack the WELCOME10 code with another code?,kb
+How should I wash a down sleeping bag?,kb
+What does the warranty cover on headlamps?,kb
+Which cards do you take?,kb
+Where is my order ORD-1004?,orders
+Has my order shipped?,orders
+What's the status of ORD-1002?,orders
+When will my package arrive?,orders
+Show me everything I've ordered,orders
+Was ORD-1001 delivered?,orders
+Can you track my order for me?,orders
+What did I order in November?,orders
+I want a refund for ORD-1001,refunds
+Please refund the water filter I bought,refunds
+Can I get my money back for ORD-1004?,refunds
+The headlamp broke and I want a refund,refunds
+Refund my order ORD-1003 please,refunds
+I'd like my money back for the tent,refunds
+I want to exchange my rain jacket for a larger size,exchange
+Can I swap my sleeping bag for a different colour?,exchange
+Exchange the trekking poles from ORD-1058 for a longer pair,exchange
+I need a different size of the jacket I ordered,exchange
+hello,clarify
+I have a problem,clarify

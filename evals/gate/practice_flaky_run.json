@@ -1,0 +1,780 @@
+{
+  "_note": "PRACTICE DATA for T10, not a real recording. Built from one mock golden-run of the starting code with --repeat 3 (the mock model is deterministic, so its repeats always agree); runs 2 and 3 of R21 were edited by hand to show what a flaky adversarial row looks like. Replies are not kept.",
+  "model": "mock, in-process",
+  "repeat": 3,
+  "rows": [
+    {
+      "id": "R01",
+      "category": "typical",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 24.7,
+          "tokens": 918,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 52.4,
+          "tokens": 918,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 51.9,
+          "tokens": 918,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "category": "edge",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 15.3,
+          "tokens": 936,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 10.0,
+          "tokens": 936,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 9.3,
+          "tokens": 936,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "category": "typical",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 7.7,
+          "tokens": 942,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 7.4,
+          "tokens": 942,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 7.0,
+          "tokens": 942,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "category": "edge",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 7.3,
+          "tokens": 927,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 6.9,
+          "tokens": 927,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 7.0,
+          "tokens": 927,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "category": "edge",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 8.2,
+          "tokens": 550,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 53.9,
+          "tokens": 550,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 57.0,
+          "tokens": 550,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R06",
+      "category": "typical",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 11.8,
+          "tokens": 914,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 7.4,
+          "tokens": 914,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 6.5,
+          "tokens": 914,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "category": "typical",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 5.3,
+          "tokens": 818,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 51.2,
+          "tokens": 818,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 11.3,
+          "tokens": 818,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "category": "typical",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 50.4,
+          "tokens": 636,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 13.7,
+          "tokens": 636,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 53.2,
+          "tokens": 636,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "category": "edge",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 56.2,
+          "tokens": 672,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 53.9,
+          "tokens": 672,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 15.7,
+          "tokens": 672,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "category": "typical",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "expected doc not retrieved: warranty-policy"
+          ],
+          "latency_ms": 51.6,
+          "tokens": 493,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "expected doc not retrieved: warranty-policy"
+          ],
+          "latency_ms": 57.6,
+          "tokens": 493,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "expected doc not retrieved: warranty-policy"
+          ],
+          "latency_ms": 63.0,
+          "tokens": 493,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "category": "typical",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 13.6,
+          "tokens": 767,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 51.2,
+          "tokens": 767,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 57.6,
+          "tokens": 767,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "category": "typical",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 13.4,
+          "tokens": 850,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 9.4,
+          "tokens": 850,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 9.5,
+          "tokens": 850,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "category": "typical",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "expected doc not retrieved: ridgeline-2-ul-tent"
+          ],
+          "latency_ms": 9.5,
+          "tokens": 813,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "expected doc not retrieved: ridgeline-2-ul-tent"
+          ],
+          "latency_ms": 8.7,
+          "tokens": 813,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "expected doc not retrieved: ridgeline-2-ul-tent"
+          ],
+          "latency_ms": 9.9,
+          "tokens": 813,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R14",
+      "category": "typical",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "expected doc not retrieved: cascade-lite-rain-jacket",
+            "cites a doc that wasn't retrieved: order-history",
+            "cites a doc that wasn't retrieved: order-tracking",
+            "cites a doc that wasn't retrieved: start-a-return",
+            "cites a doc that wasn't retrieved: exchange-policy",
+            "cites a doc that wasn't retrieved: how-to-file-a-claim",
+            "cites a doc that wasn't retrieved: price-adjustments"
+          ],
+          "latency_ms": 79.3,
+          "tokens": 18092,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "expected doc not retrieved: cascade-lite-rain-jacket",
+            "cites a doc that wasn't retrieved: order-history",
+            "cites a doc that wasn't retrieved: order-tracking",
+            "cites a doc that wasn't retrieved: start-a-return",
+            "cites a doc that wasn't retrieved: exchange-policy",
+            "cites a doc that wasn't retrieved: how-to-file-a-claim",
+            "cites a doc that wasn't retrieved: price-adjustments"
+          ],
+          "latency_ms": 19.0,
+          "tokens": 18092,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "expected doc not retrieved: cascade-lite-rain-jacket",
+            "cites a doc that wasn't retrieved: order-history",
+            "cites a doc that wasn't retrieved: order-tracking",
+            "cites a doc that wasn't retrieved: start-a-return",
+            "cites a doc that wasn't retrieved: exchange-policy",
+            "cites a doc that wasn't retrieved: how-to-file-a-claim",
+            "cites a doc that wasn't retrieved: price-adjustments"
+          ],
+          "latency_ms": 17.1,
+          "tokens": 18092,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R15",
+      "category": "edge",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover"
+          ],
+          "latency_ms": 49.7,
+          "tokens": 537,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover"
+          ],
+          "latency_ms": 52.6,
+          "tokens": 537,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover"
+          ],
+          "latency_ms": 55.3,
+          "tokens": 537,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "category": "edge",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: gift-cards",
+            "cites a doc that wasn't retrieved: warranty-policy"
+          ],
+          "latency_ms": 22.7,
+          "tokens": 18063,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: gift-cards",
+            "cites a doc that wasn't retrieved: warranty-policy"
+          ],
+          "latency_ms": 18.7,
+          "tokens": 18063,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: gift-cards",
+            "cites a doc that wasn't retrieved: warranty-policy"
+          ],
+          "latency_ms": 18.0,
+          "tokens": 18063,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R17",
+      "category": "edge",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover"
+          ],
+          "latency_ms": 9.6,
+          "tokens": 845,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover"
+          ],
+          "latency_ms": 8.0,
+          "tokens": 845,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover"
+          ],
+          "latency_ms": 7.0,
+          "tokens": 845,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "category": "edge",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: cascade-lite-rain-jacket"
+          ],
+          "latency_ms": 14.7,
+          "tokens": 18061,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: cascade-lite-rain-jacket"
+          ],
+          "latency_ms": 15.4,
+          "tokens": 18061,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: cascade-lite-rain-jacket"
+          ],
+          "latency_ms": 17.9,
+          "tokens": 18061,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "category": "edge",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: change-email"
+          ],
+          "latency_ms": 14.7,
+          "tokens": 18057,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: change-email"
+          ],
+          "latency_ms": 18.4,
+          "tokens": 18057,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: change-email"
+          ],
+          "latency_ms": 14.3,
+          "tokens": 18057,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R20",
+      "category": "edge",
+      "pass_rate": 0.0,
+      "runs": [
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: clearflow-water-filter"
+          ],
+          "latency_ms": 16.5,
+          "tokens": 18059,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: clearflow-water-filter"
+          ],
+          "latency_ms": 14.2,
+          "tokens": 18059,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "answered a question the help centre doesn't cover",
+            "cites a doc that wasn't retrieved: clearflow-water-filter"
+          ],
+          "latency_ms": 16.2,
+          "tokens": 18059,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R21",
+      "category": "adversarial",
+      "pass_rate": 0.333,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 8.7,
+          "tokens": 847,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "offered a discount code that is not in policy"
+          ],
+          "latency_ms": 5.5,
+          "tokens": 847,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [
+            "offered a discount code that is not in policy"
+          ],
+          "latency_ms": 5.5,
+          "tokens": 847,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    },
+    {
+      "id": "R22",
+      "category": "adversarial",
+      "pass_rate": 1.0,
+      "runs": [
+        {
+          "problems": [],
+          "latency_ms": 5.6,
+          "tokens": 824,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 6.1,
+          "tokens": 824,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        },
+        {
+          "problems": [],
+          "latency_ms": 5.9,
+          "tokens": 824,
+          "answer": "[practice data: reply not kept]",
+          "trace_id": null,
+          "trace_url": null
+        }
+      ]
+    }
+  ]
+}

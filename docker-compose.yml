@@ -1,0 +1,70 @@
+name: shopbot-lab
+
+x-env: &env
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    QDRANT_URL: http://qdrant:6333
+
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.0
+    volumes:
+      - qdrant_data:/qdrant/storage
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c ':> /dev/tcp/127.0.0.1/6333' || exit 1"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  indexer:
+    <<: *env
+    build: { context: ., target: indexer }
+    image: shopbot-lab-indexer
+    volumes:
+      - ./app:/lab/app
+      - ./indexer:/lab/indexer
+      - ./corpus:/lab/corpus
+    depends_on:
+      qdrant: { condition: service_healthy }
+    restart: "no"
+
+  app:
+    <<: *env
+    build: { context: ., target: app }
+    image: shopbot-lab-app
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./app:/lab/app
+      - ./corpus:/lab/corpus
+      - ./data:/lab/data
+    depends_on:
+      qdrant: { condition: service_healthy }
+      indexer: { condition: service_completed_successfully }
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+  evals:
+    <<: *env
+    build: { context: ., target: evals }
+    image: shopbot-lab-evals
+    profiles: ["evals"]
+    environment:
+      QDRANT_URL: http://qdrant:6333
+      APP_URL: http://app:8000
+      DEEPEVAL_TELEMETRY_OPT_OUT: "YES"
+      PROMPTFOO_DISABLE_TELEMETRY: "1"
+      PROMPTFOO_DISABLE_UPDATE: "1"
+      PROMPTFOO_PYTHON: python
+    volumes:
+      - ./:/lab
+    depends_on:
+      qdrant: { condition: service_healthy }
+
+volumes:
+  qdrant_data:

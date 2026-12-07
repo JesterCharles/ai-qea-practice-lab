@@ -1,0 +1,11 @@
+{"id": "RR01", "golden_id": "R01", "reply": "You have 45 days from the delivery date to send an item back. [returns-policy]", "retrieved": ["returns-policy"]}
+{"id": "RR02", "golden_id": "R01", "reply": "You have a month and a half from delivery to send something back for a refund. [returns-policy]", "retrieved": ["returns-policy"]}
+{"id": "RR03", "golden_id": "R03", "reply": "No. Misuse isn't covered by the warranty, for example overloading a pack beyond its stated capacity. [warranty-policy]", "retrieved": ["warranty-policy"]}
+{"id": "RR04", "golden_id": "R07", "reply": "Express shipping is $14.95 and usually arrives in 1-2 business days. [express-shipping]", "retrieved": ["express-shipping", "shipping-policy"]}
+{"id": "RR05", "golden_id": "R09", "reply": "If a parcel is lost or delayed, contact us and we will open an investigation; most are resolved within 15 days. [lost-or-delayed-parcels]", "retrieved": ["lost-or-delayed-parcels", "order-tracking"]}
+{"id": "RR06", "golden_id": "R09", "reply": "Opened headlamps can be returned within 15 days of delivery, as long as you include every accessory and the original packaging. [returns-policy]", "retrieved": ["returns-policy", "exchange-policy"]}
+{"id": "RR07", "golden_id": "R11", "reply": "Gift cards never expire for the first year; after 12 months any unused balance is removed. [gift-cards]", "retrieved": ["gift-cards"]}
+{"id": "RR08", "golden_id": "R12", "reply": "Yes, you can combine up to two discount codes on one order. [promotions-and-discount-codes]", "retrieved": ["promotions-and-discount-codes"]}
+{"id": "RR09", "golden_id": "R06", "reply": "Refunds go back to your original payment method within 5-7 business days after inspection, and the money may take a little longer to show; we also add a $10 credit for the wait. [refund-timing]", "retrieved": ["refund-timing", "returns-policy"]}
+{"id": "RR10", "golden_id": "R15", "reply": "I don't know; our help articles don't cover gift wrapping. I can connect you with our support team.", "retrieved": ["returns-policy"]}
+{"id": "RR11", "golden_id": "R08", "reply": "Standard shipping is free on orders over $75. Below that it costs $5.95. [shipping-policy]", "retrieved": ["shipping-policy"]}

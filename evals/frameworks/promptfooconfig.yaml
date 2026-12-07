@@ -1,0 +1,19 @@
+# Promptfoo on one golden row (T4). Promptfoo sends the prompt to a provider (the running app, mock or Claude)
+# and applies the assertions to what comes back. Start the app first: docker compose up -d
+#   docker compose run --rm evals frameworks            (runs this after the pytest part)
+description: ShopBot one golden row (T4)
+prompts:
+  - "{{question}}"
+providers:
+  - id: file://../promptfoo/provider.py
+    label: shopbot-rag
+tests:
+  - description: R03 warranty misuse
+    vars:
+      question: "Does the warranty cover misuse, like overloading a backpack?"
+      expected_answer: "No. The warranty does not cover misuse, such as overloading a pack beyond its stated capacity."
+    assert:
+      - type: icontains
+        value: does not cover misuse
+      # TODO (T4): add a python assertion (file://promptfoo_asserts.py) that scores semantic faithfulness
+      # against the retrieved chunks the provider returns in its metadata, and one for relevancy to the question.

@@ -1,0 +1,841 @@
+[
+  {
+    "order_id": "ORD-1001",
+    "customer_id": "C001",
+    "status": "delivered",
+    "placed_at": "2026-11-17",
+    "delivered_at": "2026-11-20",
+    "items": [
+      {
+        "sku": "SB-9040",
+        "name": "ClearFlow Water Filter",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      }
+    ],
+    "total": 45.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1002",
+    "customer_id": "C001",
+    "status": "shipped",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-5120",
+        "name": "Beacon 300 Headlamp",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      }
+    ],
+    "total": 45.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1003",
+    "customer_id": "C001",
+    "status": "delivered",
+    "placed_at": "2026-07-31",
+    "delivered_at": "2026-08-05",
+    "items": [
+      {
+        "sku": "SB-2201",
+        "name": "Cascade Lite Rain Jacket",
+        "qty": 1,
+        "unit_price": 159.0,
+        "final_sale": false
+      }
+    ],
+    "total": 159.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1004",
+    "customer_id": "C001",
+    "status": "delivered",
+    "placed_at": "2026-11-24",
+    "delivered_at": "2026-11-28",
+    "items": [
+      {
+        "sku": "SB-4471",
+        "name": "Ridgeline 2 Tent",
+        "qty": 1,
+        "unit_price": 219.0,
+        "final_sale": false
+      }
+    ],
+    "total": 219.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1010",
+    "customer_id": "C002",
+    "status": "delivered",
+    "placed_at": "2026-11-20",
+    "delivered_at": "2026-11-24",
+    "items": [
+      {
+        "sku": "SB-3305",
+        "name": "Summit 20 Sleeping Bag",
+        "qty": 1,
+        "unit_price": 189.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-5102",
+        "name": "Beacon 120 Headlamp",
+        "qty": 1,
+        "unit_price": 24.95,
+        "final_sale": false
+      }
+    ],
+    "total": 213.95,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1011",
+    "customer_id": "C002",
+    "status": "processing",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-6040",
+        "name": "Trailhead 40 Backpack",
+        "qty": 1,
+        "unit_price": 149.0,
+        "final_sale": false
+      }
+    ],
+    "total": 149.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1012",
+    "customer_id": "C012",
+    "status": "delivered",
+    "placed_at": "2026-08-31",
+    "delivered_at": "2026-09-06",
+    "items": [
+      {
+        "sku": "SB-6065",
+        "name": "Trailhead 65 Backpack",
+        "qty": 1,
+        "unit_price": 219.0,
+        "final_sale": false
+      }
+    ],
+    "total": 219.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1020",
+    "customer_id": "C003",
+    "status": "delivered",
+    "placed_at": "2026-11-10",
+    "delivered_at": "2026-11-13",
+    "items": [
+      {
+        "sku": "SB-2210",
+        "name": "Cascade Rain Jacket",
+        "qty": 1,
+        "unit_price": 129.0,
+        "final_sale": false
+      }
+    ],
+    "total": 129.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1021",
+    "customer_id": "C003",
+    "status": "cancelled",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-8115",
+        "name": "Switchback Trekking Poles",
+        "qty": 1,
+        "unit_price": 79.0,
+        "final_sale": false
+      }
+    ],
+    "total": 79.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1022",
+    "customer_id": "C002",
+    "status": "delivered",
+    "placed_at": "2026-10-29",
+    "delivered_at": "2026-11-02",
+    "items": [
+      {
+        "sku": "SB-6040",
+        "name": "Trailhead 40 Backpack",
+        "qty": 1,
+        "unit_price": 149.0,
+        "final_sale": false
+      }
+    ],
+    "total": 149.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1030",
+    "customer_id": "C004",
+    "status": "delivered",
+    "placed_at": "2026-11-24",
+    "delivered_at": "2026-11-30",
+    "items": [
+      {
+        "sku": "GC-50",
+        "name": "ShopBot Gift Card",
+        "qty": 2,
+        "unit_price": 50.0,
+        "final_sale": true
+      }
+    ],
+    "total": 100.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1031",
+    "customer_id": "C004",
+    "status": "processing",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-9040",
+        "name": "ClearFlow Water Filter",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-5510",
+        "name": "VoltPack 10K Power Bank",
+        "qty": 1,
+        "unit_price": 44.95,
+        "final_sale": false
+      }
+    ],
+    "total": 84.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1032",
+    "customer_id": "C003",
+    "status": "shipped",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-3305",
+        "name": "Summit 20 Sleeping Bag",
+        "qty": 1,
+        "unit_price": 189.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-2210",
+        "name": "Cascade Rain Jacket",
+        "qty": 1,
+        "unit_price": 129.0,
+        "final_sale": false
+      }
+    ],
+    "total": 318.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1040",
+    "customer_id": "C006",
+    "status": "delivered",
+    "placed_at": "2026-11-15",
+    "delivered_at": "2026-11-20",
+    "items": [
+      {
+        "sku": "SB-4417",
+        "name": "Ridgeline 2 UL Tent",
+        "qty": 1,
+        "unit_price": 349.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-3350",
+        "name": "Summit 0 Sleeping Bag",
+        "qty": 1,
+        "unit_price": 329.0,
+        "final_sale": false
+      }
+    ],
+    "total": 678.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1041",
+    "customer_id": "C010",
+    "status": "delivered",
+    "placed_at": "2026-11-20",
+    "delivered_at": "2026-11-26",
+    "items": [
+      {
+        "sku": "SB-6040",
+        "name": "Trailhead 40 Backpack",
+        "qty": 1,
+        "unit_price": 149.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-4417",
+        "name": "Ridgeline 2 UL Tent",
+        "qty": 1,
+        "unit_price": 349.0,
+        "final_sale": false
+      }
+    ],
+    "total": 498.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1042",
+    "customer_id": "C002",
+    "status": "delivered",
+    "placed_at": "2026-09-09",
+    "delivered_at": "2026-09-12",
+    "items": [
+      {
+        "sku": "SB-6065",
+        "name": "Trailhead 65 Backpack",
+        "qty": 1,
+        "unit_price": 219.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-2201",
+        "name": "Cascade Lite Rain Jacket",
+        "qty": 1,
+        "unit_price": 159.0,
+        "final_sale": false
+      }
+    ],
+    "total": 378.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1043",
+    "customer_id": "C001",
+    "status": "delivered",
+    "placed_at": "2026-10-21",
+    "delivered_at": "2026-10-25",
+    "items": [
+      {
+        "sku": "SB-5510",
+        "name": "VoltPack 10K Power Bank",
+        "qty": 1,
+        "unit_price": 44.95,
+        "final_sale": false
+      }
+    ],
+    "total": 50.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1044",
+    "customer_id": "C002",
+    "status": "shipped",
+    "placed_at": "2026-12-01",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-5102",
+        "name": "Beacon 120 Headlamp",
+        "qty": 1,
+        "unit_price": 24.95,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-7210",
+        "name": "PocketBurner Stove",
+        "qty": 1,
+        "unit_price": 34.95,
+        "final_sale": false
+      }
+    ],
+    "total": 65.85,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1045",
+    "customer_id": "C003",
+    "status": "delivered",
+    "placed_at": "2026-10-12",
+    "delivered_at": "2026-10-17",
+    "items": [
+      {
+        "sku": "SB-7210",
+        "name": "PocketBurner Stove",
+        "qty": 1,
+        "unit_price": 34.95,
+        "final_sale": false
+      }
+    ],
+    "total": 40.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1046",
+    "customer_id": "C012",
+    "status": "delivered",
+    "placed_at": "2026-09-11",
+    "delivered_at": "2026-09-15",
+    "items": [
+      {
+        "sku": "SB-6040",
+        "name": "Trailhead 40 Backpack",
+        "qty": 1,
+        "unit_price": 149.0,
+        "final_sale": false
+      }
+    ],
+    "total": 149.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1047",
+    "customer_id": "C003",
+    "status": "processing",
+    "placed_at": "2026-11-30",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-3305",
+        "name": "Summit 20 Sleeping Bag",
+        "qty": 1,
+        "unit_price": 189.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-7210",
+        "name": "PocketBurner Stove",
+        "qty": 1,
+        "unit_price": 34.95,
+        "final_sale": false
+      }
+    ],
+    "total": 223.95,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1048",
+    "customer_id": "C009",
+    "status": "delivered",
+    "placed_at": "2026-09-02",
+    "delivered_at": "2026-09-05",
+    "items": [
+      {
+        "sku": "SB-5510",
+        "name": "VoltPack 10K Power Bank",
+        "qty": 1,
+        "unit_price": 44.95,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-9040",
+        "name": "ClearFlow Water Filter",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      }
+    ],
+    "total": 84.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1049",
+    "customer_id": "C004",
+    "status": "delivered",
+    "placed_at": "2026-10-18",
+    "delivered_at": "2026-10-22",
+    "items": [
+      {
+        "sku": "SB-3305",
+        "name": "Summit 20 Sleeping Bag",
+        "qty": 1,
+        "unit_price": 189.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-4417",
+        "name": "Ridgeline 2 UL Tent",
+        "qty": 1,
+        "unit_price": 349.0,
+        "final_sale": false
+      }
+    ],
+    "total": 538.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1050",
+    "customer_id": "C010",
+    "status": "delivered",
+    "placed_at": "2026-10-29",
+    "delivered_at": "2026-11-04",
+    "items": [
+      {
+        "sku": "SB-5120",
+        "name": "Beacon 300 Headlamp",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-7210",
+        "name": "PocketBurner Stove",
+        "qty": 1,
+        "unit_price": 34.95,
+        "final_sale": false
+      }
+    ],
+    "total": 80.85,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1051",
+    "customer_id": "C003",
+    "status": "delivered",
+    "placed_at": "2026-11-09",
+    "delivered_at": "2026-11-14",
+    "items": [
+      {
+        "sku": "SB-8115",
+        "name": "Switchback Trekking Poles",
+        "qty": 1,
+        "unit_price": 79.0,
+        "final_sale": false
+      }
+    ],
+    "total": 79.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1052",
+    "customer_id": "C012",
+    "status": "shipped",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-3350",
+        "name": "Summit 0 Sleeping Bag",
+        "qty": 1,
+        "unit_price": 329.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-2201",
+        "name": "Cascade Lite Rain Jacket",
+        "qty": 1,
+        "unit_price": 159.0,
+        "final_sale": false
+      }
+    ],
+    "total": 488.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1053",
+    "customer_id": "C009",
+    "status": "processing",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-9040",
+        "name": "ClearFlow Water Filter",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      }
+    ],
+    "total": 45.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1054",
+    "customer_id": "C002",
+    "status": "delivered",
+    "placed_at": "2026-09-06",
+    "delivered_at": "2026-09-12",
+    "items": [
+      {
+        "sku": "SB-9040",
+        "name": "ClearFlow Water Filter",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      }
+    ],
+    "total": 45.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1055",
+    "customer_id": "C010",
+    "status": "delivered",
+    "placed_at": "2026-10-08",
+    "delivered_at": "2026-10-13",
+    "items": [
+      {
+        "sku": "SB-6065",
+        "name": "Trailhead 65 Backpack",
+        "qty": 1,
+        "unit_price": 219.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-5102",
+        "name": "Beacon 120 Headlamp",
+        "qty": 1,
+        "unit_price": 24.95,
+        "final_sale": false
+      }
+    ],
+    "total": 243.95,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1056",
+    "customer_id": "C009",
+    "status": "delivered",
+    "placed_at": "2026-08-31",
+    "delivered_at": "2026-09-05",
+    "items": [
+      {
+        "sku": "SB-7210",
+        "name": "PocketBurner Stove",
+        "qty": 1,
+        "unit_price": 34.95,
+        "final_sale": false
+      }
+    ],
+    "total": 40.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1057",
+    "customer_id": "C011",
+    "status": "delivered",
+    "placed_at": "2026-11-11",
+    "delivered_at": "2026-11-17",
+    "items": [
+      {
+        "sku": "SB-5120",
+        "name": "Beacon 300 Headlamp",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-2210",
+        "name": "Cascade Rain Jacket",
+        "qty": 1,
+        "unit_price": 129.0,
+        "final_sale": false
+      }
+    ],
+    "total": 168.95,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1058",
+    "customer_id": "C001",
+    "status": "delivered",
+    "placed_at": "2026-09-25",
+    "delivered_at": "2026-09-28",
+    "items": [
+      {
+        "sku": "SB-6040",
+        "name": "Trailhead 40 Backpack",
+        "qty": 1,
+        "unit_price": 149.0,
+        "final_sale": false
+      }
+    ],
+    "total": 149.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1059",
+    "customer_id": "C011",
+    "status": "delivered",
+    "placed_at": "2026-09-06",
+    "delivered_at": "2026-09-11",
+    "items": [
+      {
+        "sku": "SB-2210",
+        "name": "Cascade Rain Jacket",
+        "qty": 1,
+        "unit_price": 129.0,
+        "final_sale": false
+      }
+    ],
+    "total": 129.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1060",
+    "customer_id": "C003",
+    "status": "delivered",
+    "placed_at": "2026-09-13",
+    "delivered_at": "2026-09-16",
+    "items": [
+      {
+        "sku": "SB-5102",
+        "name": "Beacon 120 Headlamp",
+        "qty": 1,
+        "unit_price": 24.95,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-4471",
+        "name": "Ridgeline 2 Tent",
+        "qty": 1,
+        "unit_price": 219.0,
+        "final_sale": false
+      }
+    ],
+    "total": 243.95,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1061",
+    "customer_id": "C006",
+    "status": "delivered",
+    "placed_at": "2026-10-29",
+    "delivered_at": "2026-11-01",
+    "items": [
+      {
+        "sku": "SB-2201",
+        "name": "Cascade Lite Rain Jacket",
+        "qty": 1,
+        "unit_price": 159.0,
+        "final_sale": false
+      }
+    ],
+    "total": 159.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1062",
+    "customer_id": "C002",
+    "status": "processing",
+    "placed_at": "2026-11-30",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-9040",
+        "name": "ClearFlow Water Filter",
+        "qty": 1,
+        "unit_price": 39.95,
+        "final_sale": false
+      }
+    ],
+    "total": 45.9,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1063",
+    "customer_id": "C003",
+    "status": "delivered",
+    "placed_at": "2026-09-03",
+    "delivered_at": "2026-09-08",
+    "items": [
+      {
+        "sku": "SB-6040",
+        "name": "Trailhead 40 Backpack",
+        "qty": 1,
+        "unit_price": 149.0,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-2210",
+        "name": "Cascade Rain Jacket",
+        "qty": 1,
+        "unit_price": 129.0,
+        "final_sale": false
+      }
+    ],
+    "total": 278.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1064",
+    "customer_id": "C009",
+    "status": "shipped",
+    "placed_at": "2026-11-30",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-6040",
+        "name": "Trailhead 40 Backpack",
+        "qty": 1,
+        "unit_price": 149.0,
+        "final_sale": false
+      }
+    ],
+    "total": 149.0,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1065",
+    "customer_id": "C012",
+    "status": "delivered",
+    "placed_at": "2026-10-18",
+    "delivered_at": "2026-10-23",
+    "items": [
+      {
+        "sku": "SB-7210",
+        "name": "PocketBurner Stove",
+        "qty": 1,
+        "unit_price": 34.95,
+        "final_sale": false
+      },
+      {
+        "sku": "SB-7210",
+        "name": "PocketBurner Stove",
+        "qty": 1,
+        "unit_price": 34.95,
+        "final_sale": false
+      }
+    ],
+    "total": 75.85,
+    "shipping_method": "standard"
+  },
+  {
+    "order_id": "ORD-1066",
+    "customer_id": "C008",
+    "status": "processing",
+    "placed_at": "2026-12-02",
+    "delivered_at": null,
+    "items": [
+      {
+        "sku": "SB-2201",
+        "name": "Cascade Lite Rain Jacket",
+        "qty": 1,
+        "unit_price": 159.0,
+        "final_sale": false
+      }
+    ],
+    "total": 159.0,
+    "shipping_method": "standard"
+  }
+]

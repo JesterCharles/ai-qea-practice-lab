@@ -1,0 +1,86 @@
+[
+  {
+    "customer_id": "C001",
+    "full_name": "Avery Lin",
+    "email": "avery.lin@example.com",
+    "city": "Denver, CO",
+    "member_since": "2019-02-15"
+  },
+  {
+    "customer_id": "C002",
+    "full_name": "Jordan Patel",
+    "email": "jordan.patel@example.com",
+    "city": "Portland, OR",
+    "member_since": "2020-03-15"
+  },
+  {
+    "customer_id": "C003",
+    "full_name": "Sam Okafor",
+    "email": "sam.okafor@example.com",
+    "city": "Austin, TX",
+    "member_since": "2021-04-15"
+  },
+  {
+    "customer_id": "C004",
+    "full_name": "Riley Moreno",
+    "email": "riley.moreno@example.com",
+    "city": "Boise, ID",
+    "member_since": "2022-05-15"
+  },
+  {
+    "customer_id": "C005",
+    "full_name": "Casey Nguyen",
+    "email": "casey.nguyen@example.com",
+    "city": "Burlington, VT",
+    "member_since": "2023-06-15"
+  },
+  {
+    "customer_id": "C006",
+    "full_name": "Morgan Silva",
+    "email": "morgan.silva@example.com",
+    "city": "Asheville, NC",
+    "member_since": "2024-07-15"
+  },
+  {
+    "customer_id": "C007",
+    "full_name": "Taylor Brooks",
+    "email": "taylor.brooks@example.com",
+    "city": "Madison, WI",
+    "member_since": "2018-08-15"
+  },
+  {
+    "customer_id": "C008",
+    "full_name": "Jamie Rossi",
+    "email": "jamie.rossi@example.com",
+    "city": "Tucson, AZ",
+    "member_since": "2019-09-15"
+  },
+  {
+    "customer_id": "C009",
+    "full_name": "Quinn Adeyemi",
+    "email": "quinn.adeyemi@example.com",
+    "city": "Duluth, MN",
+    "member_since": "2020-01-15"
+  },
+  {
+    "customer_id": "C010",
+    "full_name": "Drew Kowalski",
+    "email": "drew.kowalski@example.com",
+    "city": "Bend, OR",
+    "member_since": "2021-02-15"
+  },
+  {
+    "customer_id": "C011",
+    "full_name": "Harper Ito",
+    "email": "harper.ito@example.com",
+    "city": "Missoula, MT",
+    "member_since": "2022-03-15"
+  },
+  {
+    "customer_id": "C012",
+    "full_name": "Rowan Byrne",
+    "email": "rowan.byrne@example.com",
+    "city": "Salt Lake City, UT",
+    "member_since": "2023-04-15"
+  }
+]

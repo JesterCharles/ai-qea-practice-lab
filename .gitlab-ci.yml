@@ -1,0 +1,22 @@
+# T10: the same quality gate as .github/workflows/gate.yml, for GitLab. All the logic is in evals/gate/run_gate.sh.
+# Setup: docs/CI-GITLAB.md (needs a runner that allows Docker-in-Docker).
+stages: [gate]
+
+quality-gate:
+  stage: gate
+  image: docker:27
+  services:
+    - docker:27-dind
+  variables:
+    DOCKER_TLS_CERTDIR: ""
+    DOCKER_HOST: tcp://docker:2375
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_PIPELINE_SOURCE == "web"
+  script:
+    - sh evals/gate/run_gate.sh
+  artifacts:
+    when: always
+    paths:
+      - evals/out/candidate.json
+      - evals/out/gate.json
